@@ -26,18 +26,20 @@ Add the hosted Streamable HTTP endpoint directly to your `.mcp.json`, Cursor, Cl
 }
 ```
 
-Or run locally via `npx` directly from GitHub (`github:joeyg6393/agentbreakwatch-mcp`) or npm (`agentbreakwatch-mcp`) over stdio transport:
+Or run locally over stdio transport with `npx -y agentbreakwatch-mcp` from npm:
 
 ```json
 {
   "mcpServers": {
     "agentbreakwatch": {
       "command": "npx",
-      "args": ["-y", "github:joeyg6393/agentbreakwatch-mcp"]
+      "args": ["-y", "agentbreakwatch-mcp"]
     }
   }
 }
 ```
+
+The GitHub source (`github:joeyg6393/agentbreakwatch-mcp`) still works as an alternative to the npm package.
 
 ## Available MCP Tools
 
