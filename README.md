@@ -1,6 +1,6 @@
 # AgentBreakWatch MCP Server (`agentbreakwatch-mcp`)
 
-[![M8ven Verified](https://m8ven.ai/badge/mcp/joeyg6393-agentbreakwatch-mcp-mnemcc?v=8f872105295131574b4ffc70b53fef4e&variant=verified)](https://m8ven.ai/mcp/joeyg6393-agentbreakwatch-mcp-mnemcc?s=readme)
+[![M8ven Verified](https://m8ven.ai/badge/mcp/joeyg6393-agentbreakwatch-mcp-mnemcc?v=8f872105295131574b4ffc70b53fef4e&variant=verified)](https://m8ven.ai/mcp/joeyg6393-agentbreakwatch-mcp-mnemcc?s=readme) [![Glama MCP server score](https://glama.ai/mcp/servers/joeyg6393/agentbreakwatch-mcp/badges/score.svg)](https://glama.ai/mcp/servers/joeyg6393/agentbreakwatch-mcp)
 
 Official Model Context Protocol (MCP) server for **[AgentBreakWatch](https://agentbreakwatch.com)**, the live breaking-change and `tools/list` JSON Schema drift telemetry index across **32 core AI Agent SDKs** and **226 MCP servers** (**258+ total tracked packages**) on npm and PyPI.
 
@@ -62,6 +62,10 @@ The GitHub source (`github:joeyg6393/agentbreakwatch-mcp`) still works as an alt
 - [Design, Figma, Storybook & UI Component MCP Servers](https://agentbreakwatch.com/c/design-ui)
 - [Payments, Stripe & FinTech MCP Servers](https://agentbreakwatch.com/c/payments)
 - [MCP Bridges, Transports, Inspectors & Developer Tools](https://agentbreakwatch.com/c/mcp-bridges-devtools)
+
+## Glama Listing
+
+This server is listed on Glama: [glama.ai/mcp/servers/joeyg6393/agentbreakwatch-mcp](https://glama.ai/mcp/servers/joeyg6393/agentbreakwatch-mcp). On the listing you can browse the server's tools, check its quality score, and try it online with the [MCP Inspector](https://glama.ai/mcp/inspector).
 
 ## License
 
